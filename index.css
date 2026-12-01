@@ -44,13 +44,3 @@ h1 {
   color: #4b5563;
   line-height: 1.6;
 }
-
-.button {
-  display: inline-block;
-  padding: 12px 18px;
-  border-radius: 8px;
-  background: var(--accent);
-  color: #ffffff;
-  font-weight: 700;
-  text-decoration: none;
-}
