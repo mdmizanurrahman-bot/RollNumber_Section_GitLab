@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="420" viewBox="0 0 1040 420" role="img" aria-labelledby="title description">
+  <title id="title">Git commit graph</title>
+  <desc id="description">Output of git log --graph --oneline --all --decorate after resolving the branch merge conflict.</desc>
+  <rect width="1040" height="390" rx="14" fill="#111827"/>
+  <text x="28" y="42" fill="#e5e7eb" font-family="Arial, sans-serif" font-size="20" font-weight="700">Git commit graph</text>
+  <text x="28" y="68" fill="#9ca3af" font-family="monospace" font-size="13">git log --graph --oneline --all --decorate</text>
+  <g fill="#d1d5db" font-family="monospace" font-size="14" xml:space="preserve">
+    <text x="28" y="111">*   c7b37ef (HEAD -&gt; main) Resolve branch-2 CSS conflict</text>
+    <text x="28" y="139">|\</text>
+    <text x="28" y="167">| * 64a4e0b (branch-2) Change branch-2 accent and card radius</text>
+    <text x="28" y="195">* | f7cacdc Update main accent color</text>
+    <text x="28" y="223">* |   272306c Merge branch-1 into main</text>
+    <text x="28" y="251">|\ \</text>
+    <text x="28" y="279">| |/</text>
+    <text x="28" y="307">|/|</text>
+    <text x="28" y="335">| * 3c97465 (branch-1) Polish card spacing and shadow</text>
+    <text x="28" y="363">|/</text>
+    <text x="28" y="387">* 9688ae4 Create base card page</text>
+  </g>
+</svg>
