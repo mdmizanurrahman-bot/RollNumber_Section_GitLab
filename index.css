@@ -20,7 +20,7 @@ body {
 .card {
   width: min(100%, 520px);
   padding: 48px;
-  border-radius: 16px;
+  border-radius: 20px;
   background: #ffffff;
   box-shadow: 0 16px 36px rgba(31, 41, 55, 0.14);
 }
