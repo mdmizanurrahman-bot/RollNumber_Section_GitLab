@@ -19,10 +19,10 @@ body {
 
 .card {
   width: min(100%, 520px);
-  padding: 40px;
+  padding: 48px;
   border-radius: 16px;
   background: #ffffff;
-  box-shadow: 0 12px 30px rgba(31, 41, 55, 0.1);
+  box-shadow: 0 16px 36px rgba(31, 41, 55, 0.14);
 }
 
 .eyebrow {
